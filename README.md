@@ -1,1 +1,3 @@
-# This repository will be used to record the problem statements and their solution in Java which I use to practice.
+# LeetCode in Java
+
+Problems I've solved for practice, each with the problem statement and my Java solution.
